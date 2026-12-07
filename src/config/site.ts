@@ -12,7 +12,7 @@ export const site = {
   locale: "en",
   github: "https://github.com/ChandrakantPal",
   linkedin: "https://www.linkedin.com/in/chandrakant-pal",
-  resume: "https://resume.i3dly.dev",
+  resume: "https://resume.ck16.dev",
 } as const;
 
 /** `https://ck16.dev/blog/some-post` from `/blog/some-post`. */
