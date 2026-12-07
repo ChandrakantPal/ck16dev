@@ -1,14 +1,15 @@
 import Image from "next/image";
+import { site } from "@/config/site";
 import SectionHeader from "./SectionHeader";
 
 const socialLinks = [
   {
-    href: "https://github.com/ChandrakantPal",
+    href: site.github,
     label: "GitHub profile",
     icon: "/images/logos/github.png",
   },
   {
-    href: "https://www.linkedin.com/in/chandrakant-pal",
+    href: site.linkedin,
     label: "LinkedIn profile",
     icon: "/images/logos/linkedin.png",
   },
@@ -41,6 +42,17 @@ const Contact = () => (
         </a>
       ))}
     </div>
+    <p className="pb-10 text-center md:pb-16">
+      <a
+        href={site.resume}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex text-xl font-medium rounded hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      >
+        <span className="mr-2 text-accent">open</span>
+        <span>./resume.pdf</span>
+      </a>
+    </p>
   </section>
 );
 

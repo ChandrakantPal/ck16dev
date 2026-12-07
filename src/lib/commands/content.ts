@@ -10,6 +10,7 @@ export const readableFiles: Record<string, string[]> = {
   "contact.txt": [
     "github.com/ChandrakantPal",
     "linkedin.com/in/chandrakant-pal",
+    "resume.ck16.dev",
   ],
 };
 
